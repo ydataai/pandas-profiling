@@ -66,7 +66,9 @@ dependencies = [
     "imagehash==4.3.2",
     "wordcloud>=1.9.4",
     "dacite>=1.9, <2",
-    "numba>=0.60,<0.68",
+    # Numba 0.63.0 is the first release with Python 3.14 wheels.
+    "numba>=0.60,<0.68; python_version < '3.14'",
+    "numba>=0.63,<0.68; python_version >= '3.14'",
 ]
 
 dynamic = [
